@@ -218,9 +218,9 @@ The models here are reimplementations following these papers, not the authors' c
 
 ## Authors
 
-- Büşra Şahin ([busraa6](https://github.com/busraa6)): data curation and preprocessing in the original project; the rebuild.
-- Gonca Kaplan ([itu-itis23-kaplang22](https://github.com/itu-itis23-kaplang22)): model pipeline and training in the original project.
-- Umut Çalıkkasap: evaluation, analysis and report in the original project.
+- Büşra Şahin ([busraa6](https://github.com/busraa6))
+- Gonca Kaplan ([itu-itis23-kaplang22](https://github.com/itu-itis23-kaplang22))
+- Umut Çalıkkasap
 
 ## License
 
