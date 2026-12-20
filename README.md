@@ -6,11 +6,8 @@ that are only partly observed. Both models share one backbone, so any difference
 convolution alone. A second pair of models is trained with corruption-aware augmentation to measure how much of
 the lost accuracy can be recovered.
 
-- Original project: spring 2026, YZV 416E Computer Vision, Istanbul Technical University, team SeeAI with
-  Gonca Kaplan and Umut Çalıkkasap.
-- Rebuilt: December 2026. The rebuild trains on the official cross-subject and cross-view splits with two
-  bodies and full-length sequences, puts both models on a matched backbone, extends the robustness test to 24
-  conditions, adds corruption-aware training, and makes the whole experiment one reproducible Kaggle notebook.
+- Course project of YZV 416E Computer Vision, Istanbul Technical University (spring 2026), team SeeAI with
+  Gonca Kaplan and Umut Çalıkkasap; this version dates from December 2026.
 - **Data: NTU RGB+D 60** (Kinect v2 skeletons recorded at the ROSE Lab, Nanyang Technological University;
   released 2016), 56,578 sequences of 60 actions by 40 subjects from 80 camera viewpoints. All numbers below are
   on the official test splits of this release.
@@ -195,18 +192,6 @@ kaggle/make_notebook.py   builds the Kaggle notebooks
 results/                  merged results and the history and log of every run
 docs/figures/             figures in this README
 ```
-
-## Changes from the original project
-
-| Original (spring 2026) | Rebuild (December 2026) |
-|---|---|
-| Preprocessed 30-frame, single-body skeletons with a random train/test split | Official NTU RGB+D 60 cross-subject and cross-view splits, two bodies, full-length sequences |
-| ST-GCN baseline and a lightweight four-block CTR-GCN | Ten-block backbone shared by both models, so the comparison isolates the graph convolution |
-| Bone stream precomputed from clean joints | Bones computed inside the model, so corruptions reach joints and bones consistently |
-| Tests for missing joints, noise and shortened sequences | 24 conditions with fixed seeds, identical inputs for every model, plus viewpoint, occlusion and frozen frames |
-| Early recognition by keeping the first 15 frames | The observed part of the action resampled to the full input length |
-| One training recipe with mild augmentation | Standard and corruption-aware training compared as separate models |
-| Notebook | Python package and a reproducible Kaggle notebook |
 
 ## References
 
