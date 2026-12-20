@@ -1,0 +1,12 @@
+{
+ "run": "xsub_stgcn_robust",
+ "protocol": "xsub",
+ "model": "stgcn",
+ "aug": "robust",
+ "epochs": 30,
+ "params": 3142546,
+ "top1": 0.8755382895469666,
+ "top5": 0.9782252907752991,
+ "train_minutes": 84.94197814861933,
+ "seed": 0
+}

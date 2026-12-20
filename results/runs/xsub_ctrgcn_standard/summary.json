@@ -1,0 +1,12 @@
+{
+ "run": "xsub_ctrgcn_standard",
+ "protocol": "xsub",
+ "model": "ctrgcn",
+ "aug": "standard",
+ "epochs": 30,
+ "params": 3378380,
+ "top1": 0.8941590189933777,
+ "top5": 0.981257975101471,
+ "train_minutes": 177.33473239739735,
+ "seed": 0
+}

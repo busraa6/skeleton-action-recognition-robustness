@@ -1,0 +1,145 @@
+run,protocol,model,aug,condition,level,top1,top5
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,clean,,0.8916,0.9823
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,viewpoint,15,0.8916,0.9825
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,viewpoint,30,0.8914,0.9823
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,viewpoint,45,0.8892,0.9824
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,viewpoint,60,0.8868,0.9818
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,viewpoint,90,0.8808,0.9811
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,noise,0.01,0.8807,0.9795
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,noise,0.02,0.8711,0.9765
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,noise,0.05,0.8351,0.9687
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,noise,0.1,0.751,0.9403
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,joint_dropout,1,0.8871,0.9819
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,joint_dropout,3,0.8764,0.9792
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,joint_dropout,5,0.8642,0.9771
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,joint_dropout,10,0.8154,0.9647
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,occlusion,left arm,0.8313,0.9588
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,occlusion,right arm,0.7369,0.9254
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,occlusion,legs,0.8731,0.9776
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,occlusion,torso and head,0.8682,0.9767
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,freeze,0.1,0.8868,0.9814
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,freeze,0.25,0.8713,0.9791
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,freeze,0.5,0.7813,0.9574
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,early,0.25,0.2026,0.492
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,early,0.5,0.7342,0.947
+xsub_ctrgcn_robust,xsub,ctrgcn,robust,early,0.75,0.8822,0.9821
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,clean,,0.8942,0.9813
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,viewpoint,15,0.8944,0.9811
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,viewpoint,30,0.8917,0.9798
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,viewpoint,45,0.8865,0.9782
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,viewpoint,60,0.8787,0.9779
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,viewpoint,90,0.8631,0.973
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,noise,0.01,0.7801,0.9477
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,noise,0.02,0.535,0.8479
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,noise,0.05,0.0904,0.3011
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,noise,0.1,0.0269,0.1454
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,joint_dropout,1,0.7224,0.894
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,joint_dropout,3,0.4963,0.7284
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,joint_dropout,5,0.3405,0.5865
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,joint_dropout,10,0.1359,0.3229
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,occlusion,left arm,0.7375,0.9289
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,occlusion,right arm,0.5954,0.8367
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,occlusion,legs,0.6528,0.8594
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,occlusion,torso and head,0.5419,0.8073
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,freeze,0.1,0.8892,0.9798
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,freeze,0.25,0.8141,0.9662
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,freeze,0.5,0.5566,0.8334
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,early,0.25,0.2181,0.5093
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,early,0.5,0.7394,0.9427
+xsub_ctrgcn_standard,xsub,ctrgcn,standard,early,0.75,0.8791,0.9794
+xsub_stgcn_robust,xsub,stgcn,robust,clean,,0.8755,0.9782
+xsub_stgcn_robust,xsub,stgcn,robust,viewpoint,15,0.8766,0.9789
+xsub_stgcn_robust,xsub,stgcn,robust,viewpoint,30,0.8739,0.9793
+xsub_stgcn_robust,xsub,stgcn,robust,viewpoint,45,0.8718,0.9784
+xsub_stgcn_robust,xsub,stgcn,robust,viewpoint,60,0.8687,0.9772
+xsub_stgcn_robust,xsub,stgcn,robust,viewpoint,90,0.8558,0.9748
+xsub_stgcn_robust,xsub,stgcn,robust,noise,0.01,0.868,0.9756
+xsub_stgcn_robust,xsub,stgcn,robust,noise,0.02,0.8542,0.9728
+xsub_stgcn_robust,xsub,stgcn,robust,noise,0.05,0.8128,0.9602
+xsub_stgcn_robust,xsub,stgcn,robust,noise,0.1,0.7127,0.9269
+xsub_stgcn_robust,xsub,stgcn,robust,joint_dropout,1,0.8724,0.9779
+xsub_stgcn_robust,xsub,stgcn,robust,joint_dropout,3,0.8613,0.9753
+xsub_stgcn_robust,xsub,stgcn,robust,joint_dropout,5,0.8485,0.9711
+xsub_stgcn_robust,xsub,stgcn,robust,joint_dropout,10,0.7986,0.9611
+xsub_stgcn_robust,xsub,stgcn,robust,occlusion,left arm,0.8103,0.9537
+xsub_stgcn_robust,xsub,stgcn,robust,occlusion,right arm,0.7165,0.9165
+xsub_stgcn_robust,xsub,stgcn,robust,occlusion,legs,0.8641,0.9752
+xsub_stgcn_robust,xsub,stgcn,robust,occlusion,torso and head,0.8521,0.9731
+xsub_stgcn_robust,xsub,stgcn,robust,freeze,0.1,0.87,0.9774
+xsub_stgcn_robust,xsub,stgcn,robust,freeze,0.25,0.8481,0.9751
+xsub_stgcn_robust,xsub,stgcn,robust,freeze,0.5,0.7476,0.949
+xsub_stgcn_robust,xsub,stgcn,robust,early,0.25,0.169,0.4333
+xsub_stgcn_robust,xsub,stgcn,robust,early,0.5,0.6833,0.9281
+xsub_stgcn_robust,xsub,stgcn,robust,early,0.75,0.8644,0.9764
+xsub_stgcn_standard,xsub,stgcn,standard,clean,,0.8894,0.9819
+xsub_stgcn_standard,xsub,stgcn,standard,viewpoint,15,0.8869,0.9822
+xsub_stgcn_standard,xsub,stgcn,standard,viewpoint,30,0.8822,0.9816
+xsub_stgcn_standard,xsub,stgcn,standard,viewpoint,45,0.8749,0.9799
+xsub_stgcn_standard,xsub,stgcn,standard,viewpoint,60,0.8661,0.9774
+xsub_stgcn_standard,xsub,stgcn,standard,viewpoint,90,0.839,0.971
+xsub_stgcn_standard,xsub,stgcn,standard,noise,0.01,0.64,0.8698
+xsub_stgcn_standard,xsub,stgcn,standard,noise,0.02,0.3411,0.6543
+xsub_stgcn_standard,xsub,stgcn,standard,noise,0.05,0.1386,0.3293
+xsub_stgcn_standard,xsub,stgcn,standard,noise,0.1,0.0513,0.2065
+xsub_stgcn_standard,xsub,stgcn,standard,joint_dropout,1,0.8515,0.9733
+xsub_stgcn_standard,xsub,stgcn,standard,joint_dropout,3,0.7352,0.9327
+xsub_stgcn_standard,xsub,stgcn,standard,joint_dropout,5,0.5851,0.8512
+xsub_stgcn_standard,xsub,stgcn,standard,joint_dropout,10,0.2715,0.5713
+xsub_stgcn_standard,xsub,stgcn,standard,occlusion,left arm,0.8103,0.9515
+xsub_stgcn_standard,xsub,stgcn,standard,occlusion,right arm,0.6744,0.8885
+xsub_stgcn_standard,xsub,stgcn,standard,occlusion,legs,0.8151,0.9544
+xsub_stgcn_standard,xsub,stgcn,standard,occlusion,torso and head,0.6714,0.9054
+xsub_stgcn_standard,xsub,stgcn,standard,freeze,0.1,0.877,0.9798
+xsub_stgcn_standard,xsub,stgcn,standard,freeze,0.25,0.7909,0.96
+xsub_stgcn_standard,xsub,stgcn,standard,freeze,0.5,0.504,0.8022
+xsub_stgcn_standard,xsub,stgcn,standard,early,0.25,0.1773,0.4529
+xsub_stgcn_standard,xsub,stgcn,standard,early,0.5,0.6984,0.9308
+xsub_stgcn_standard,xsub,stgcn,standard,early,0.75,0.8752,0.9796
+xview_ctrgcn_standard,xview,ctrgcn,standard,clean,,0.9458,0.9932
+xview_ctrgcn_standard,xview,ctrgcn,standard,viewpoint,15,0.9457,0.9932
+xview_ctrgcn_standard,xview,ctrgcn,standard,viewpoint,30,0.9427,0.9932
+xview_ctrgcn_standard,xview,ctrgcn,standard,viewpoint,45,0.9382,0.993
+xview_ctrgcn_standard,xview,ctrgcn,standard,viewpoint,60,0.9313,0.9926
+xview_ctrgcn_standard,xview,ctrgcn,standard,viewpoint,90,0.9141,0.99
+xview_ctrgcn_standard,xview,ctrgcn,standard,noise,0.01,0.8314,0.9681
+xview_ctrgcn_standard,xview,ctrgcn,standard,noise,0.02,0.6271,0.9059
+xview_ctrgcn_standard,xview,ctrgcn,standard,noise,0.05,0.1729,0.4496
+xview_ctrgcn_standard,xview,ctrgcn,standard,noise,0.1,0.0213,0.1112
+xview_ctrgcn_standard,xview,ctrgcn,standard,joint_dropout,1,0.7516,0.9059
+xview_ctrgcn_standard,xview,ctrgcn,standard,joint_dropout,3,0.4885,0.732
+xview_ctrgcn_standard,xview,ctrgcn,standard,joint_dropout,5,0.3155,0.5842
+xview_ctrgcn_standard,xview,ctrgcn,standard,joint_dropout,10,0.1181,0.3387
+xview_ctrgcn_standard,xview,ctrgcn,standard,occlusion,left arm,0.7815,0.9437
+xview_ctrgcn_standard,xview,ctrgcn,standard,occlusion,right arm,0.6267,0.8525
+xview_ctrgcn_standard,xview,ctrgcn,standard,occlusion,legs,0.6426,0.8603
+xview_ctrgcn_standard,xview,ctrgcn,standard,occlusion,torso and head,0.4443,0.7408
+xview_ctrgcn_standard,xview,ctrgcn,standard,freeze,0.1,0.9375,0.993
+xview_ctrgcn_standard,xview,ctrgcn,standard,freeze,0.25,0.8578,0.9818
+xview_ctrgcn_standard,xview,ctrgcn,standard,freeze,0.5,0.5853,0.8675
+xview_ctrgcn_standard,xview,ctrgcn,standard,early,0.25,0.2498,0.5375
+xview_ctrgcn_standard,xview,ctrgcn,standard,early,0.5,0.813,0.9721
+xview_ctrgcn_standard,xview,ctrgcn,standard,early,0.75,0.9361,0.9918
+xview_stgcn_standard,xview,stgcn,standard,clean,,0.9357,0.9924
+xview_stgcn_standard,xview,stgcn,standard,viewpoint,15,0.934,0.9927
+xview_stgcn_standard,xview,stgcn,standard,viewpoint,30,0.9329,0.993
+xview_stgcn_standard,xview,stgcn,standard,viewpoint,45,0.9273,0.9923
+xview_stgcn_standard,xview,stgcn,standard,viewpoint,60,0.9178,0.9913
+xview_stgcn_standard,xview,stgcn,standard,viewpoint,90,0.8924,0.9872
+xview_stgcn_standard,xview,stgcn,standard,noise,0.01,0.6557,0.885
+xview_stgcn_standard,xview,stgcn,standard,noise,0.02,0.3269,0.6287
+xview_stgcn_standard,xview,stgcn,standard,noise,0.05,0.0888,0.2298
+xview_stgcn_standard,xview,stgcn,standard,noise,0.1,0.0326,0.1397
+xview_stgcn_standard,xview,stgcn,standard,joint_dropout,1,0.8721,0.9768
+xview_stgcn_standard,xview,stgcn,standard,joint_dropout,3,0.712,0.9069
+xview_stgcn_standard,xview,stgcn,standard,joint_dropout,5,0.542,0.7914
+xview_stgcn_standard,xview,stgcn,standard,joint_dropout,10,0.2365,0.4968
+xview_stgcn_standard,xview,stgcn,standard,occlusion,left arm,0.8351,0.9584
+xview_stgcn_standard,xview,stgcn,standard,occlusion,right arm,0.6839,0.8976
+xview_stgcn_standard,xview,stgcn,standard,occlusion,legs,0.8564,0.9755
+xview_stgcn_standard,xview,stgcn,standard,occlusion,torso and head,0.6719,0.9085
+xview_stgcn_standard,xview,stgcn,standard,freeze,0.1,0.9248,0.9911
+xview_stgcn_standard,xview,stgcn,standard,freeze,0.25,0.8306,0.9721
+xview_stgcn_standard,xview,stgcn,standard,freeze,0.5,0.524,0.8182
+xview_stgcn_standard,xview,stgcn,standard,early,0.25,0.2192,0.5058
+xview_stgcn_standard,xview,stgcn,standard,early,0.5,0.7695,0.9612
+xview_stgcn_standard,xview,stgcn,standard,early,0.75,0.9266,0.9914

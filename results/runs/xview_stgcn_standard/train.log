@@ -1,0 +1,57 @@
+[17:25:37] xview_stgcn_standard: train (37646, 3, 128, 25, 2), test (18932, 3, 128, 25, 2)
+[17:25:37] stgcn: 3.14 M parameters
+[17:28:12] epoch 1 | loss 2.8032 | train_acc 0.2585 | lr 0.0200 | seconds 153.8494
+[17:30:44] epoch 2 | loss 1.7968 | train_acc 0.4723 | lr 0.0400 | seconds 151.8627
+[17:33:18] epoch 3 | loss 1.5080 | train_acc 0.5529 | lr 0.0600 | seconds 154.2139
+[17:35:51] epoch 4 | loss 1.3477 | train_acc 0.5931 | lr 0.0800 | seconds 153.5763
+[17:38:59] epoch 5 | loss 1.2485 | train_acc 0.6256 | lr 0.1000 | seconds 153.3531 | test_top1 0.6700
+[17:41:32] epoch 6 | loss 1.1655 | train_acc 0.6497 | lr 0.0996 | seconds 152.9914
+[17:44:05] epoch 7 | loss 1.0512 | train_acc 0.6816 | lr 0.0984 | seconds 153.0946
+[17:46:38] epoch 8 | loss 0.9717 | train_acc 0.7033 | lr 0.0965 | seconds 153.0209
+[17:49:11] epoch 9 | loss 0.9303 | train_acc 0.7169 | lr 0.0938 | seconds 152.9980
+[17:52:13] epoch 10 | loss 0.8842 | train_acc 0.7278 | lr 0.0905 | seconds 152.5087 | test_top1 0.7665
+[17:54:46] epoch 11 | loss 0.8345 | train_acc 0.7389 | lr 0.0865 | seconds 153.3610
+[17:57:19] epoch 12 | loss 0.7953 | train_acc 0.7524 | lr 0.0819 | seconds 153.1235
+[17:59:53] epoch 13 | loss 0.7648 | train_acc 0.7615 | lr 0.0768 | seconds 153.5675
+[18:02:26] epoch 14 | loss 0.7264 | train_acc 0.7714 | lr 0.0713 | seconds 153.5899
+[18:05:28] epoch 15 | loss 0.6949 | train_acc 0.7821 | lr 0.0655 | seconds 153.0032 | test_top1 0.7954
+[18:08:02] epoch 16 | loss 0.6682 | train_acc 0.7925 | lr 0.0594 | seconds 153.7334
+[18:10:36] epoch 17 | loss 0.6384 | train_acc 0.7993 | lr 0.0532 | seconds 153.7350
+[18:13:09] epoch 18 | loss 0.5980 | train_acc 0.8117 | lr 0.0469 | seconds 153.1110
+[18:15:42] epoch 19 | loss 0.5621 | train_acc 0.8229 | lr 0.0406 | seconds 153.0442
+[18:18:44] epoch 20 | loss 0.5224 | train_acc 0.8364 | lr 0.0346 | seconds 153.2264 | test_top1 0.8821
+[18:21:18] epoch 21 | loss 0.4931 | train_acc 0.8459 | lr 0.0287 | seconds 153.1530
+[18:23:51] epoch 22 | loss 0.4545 | train_acc 0.8559 | lr 0.0232 | seconds 153.2070
+[18:26:24] epoch 23 | loss 0.4096 | train_acc 0.8722 | lr 0.0181 | seconds 153.2471
+[18:28:57] epoch 24 | loss 0.3714 | train_acc 0.8830 | lr 0.0136 | seconds 153.2931
+[18:32:00] epoch 25 | loss 0.3313 | train_acc 0.8960 | lr 0.0096 | seconds 153.1308 | test_top1 0.9288
+[18:34:33] epoch 26 | loss 0.2948 | train_acc 0.9094 | lr 0.0062 | seconds 153.1207
+[18:37:06] epoch 27 | loss 0.2683 | train_acc 0.9161 | lr 0.0035 | seconds 153.0190
+[18:39:39] epoch 28 | loss 0.2410 | train_acc 0.9273 | lr 0.0016 | seconds 152.9397
+[18:42:12] epoch 29 | loss 0.2292 | train_acc 0.9297 | lr 0.0004 | seconds 152.9622
+[18:45:13] epoch 30 | loss 0.2188 | train_acc 0.9344 | lr 0.0000 | seconds 152.5890 | test_top1 0.9357
+[18:45:43] done: {"run": "xview_stgcn_standard", "protocol": "xview", "model": "stgcn", "aug": "standard", "epochs": 30, "params": 3142546, "top1": 0.9357172846794128, "top5": 0.9924466609954834, "train_minutes": 80.07792639334997, "seed": 0}
+[18:46:15] xview_stgcn_standard         clean          None            top1 0.9357 top5 0.9924
+[18:46:44] xview_stgcn_standard         viewpoint      15              top1 0.9340 top5 0.9927
+[18:47:13] xview_stgcn_standard         viewpoint      30              top1 0.9329 top5 0.9930
+[18:47:43] xview_stgcn_standard         viewpoint      45              top1 0.9273 top5 0.9923
+[18:48:12] xview_stgcn_standard         viewpoint      60              top1 0.9178 top5 0.9913
+[18:48:41] xview_stgcn_standard         viewpoint      90              top1 0.8924 top5 0.9872
+[18:49:10] xview_stgcn_standard         noise          0.01            top1 0.6557 top5 0.8850
+[18:49:39] xview_stgcn_standard         noise          0.02            top1 0.3269 top5 0.6287
+[18:50:08] xview_stgcn_standard         noise          0.05            top1 0.0888 top5 0.2298
+[18:50:37] xview_stgcn_standard         noise          0.1             top1 0.0326 top5 0.1397
+[18:51:06] xview_stgcn_standard         joint_dropout  1               top1 0.8721 top5 0.9768
+[18:51:35] xview_stgcn_standard         joint_dropout  3               top1 0.7120 top5 0.9069
+[18:52:04] xview_stgcn_standard         joint_dropout  5               top1 0.5420 top5 0.7914
+[18:52:34] xview_stgcn_standard         joint_dropout  10              top1 0.2365 top5 0.4968
+[18:53:03] xview_stgcn_standard         occlusion      left arm        top1 0.8351 top5 0.9584
+[18:53:31] xview_stgcn_standard         occlusion      right arm       top1 0.6839 top5 0.8976
+[18:54:00] xview_stgcn_standard         occlusion      legs            top1 0.8564 top5 0.9755
+[18:54:29] xview_stgcn_standard         occlusion      torso and head  top1 0.6719 top5 0.9085
+[18:54:58] xview_stgcn_standard         freeze         0.1             top1 0.9248 top5 0.9911
+[18:55:28] xview_stgcn_standard         freeze         0.25            top1 0.8306 top5 0.9721
+[18:55:57] xview_stgcn_standard         freeze         0.5             top1 0.5240 top5 0.8182
+[18:56:25] xview_stgcn_standard         early          0.25            top1 0.2192 top5 0.5058
+[18:56:54] xview_stgcn_standard         early          0.5             top1 0.7695 top5 0.9612
+[18:57:23] xview_stgcn_standard         early          0.75            top1 0.9266 top5 0.9914

@@ -1,0 +1,12 @@
+{
+ "run": "xview_ctrgcn_standard",
+ "protocol": "xview",
+ "model": "ctrgcn",
+ "aug": "standard",
+ "epochs": 30,
+ "params": 3378380,
+ "top1": 0.9457532167434692,
+ "top5": 0.9931861162185669,
+ "train_minutes": 166.92308106422425,
+ "seed": 0
+}

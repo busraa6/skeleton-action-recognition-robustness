@@ -1,0 +1,12 @@
+{
+ "run": "xview_stgcn_standard",
+ "protocol": "xview",
+ "model": "stgcn",
+ "aug": "standard",
+ "epochs": 30,
+ "params": 3142546,
+ "top1": 0.9357172846794128,
+ "top5": 0.9924466609954834,
+ "train_minutes": 80.07792639334997,
+ "seed": 0
+}

@@ -1,0 +1,12 @@
+{
+ "run": "xsub_ctrgcn_robust",
+ "protocol": "xsub",
+ "model": "ctrgcn",
+ "aug": "robust",
+ "epochs": 30,
+ "params": 3378380,
+ "top1": 0.8916115760803223,
+ "top5": 0.9822890758514404,
+ "train_minutes": 177.9139907201131,
+ "seed": 0
+}

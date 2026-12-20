@@ -1,0 +1,74 @@
+[
+ {
+  "run": "xsub_ctrgcn_robust",
+  "protocol": "xsub",
+  "model": "ctrgcn",
+  "aug": "robust",
+  "epochs": 30,
+  "params": 3378380,
+  "top1": 0.8916115760803223,
+  "top5": 0.9822890758514404,
+  "train_minutes": 177.9139907201131,
+  "seed": 0
+ },
+ {
+  "run": "xsub_ctrgcn_standard",
+  "protocol": "xsub",
+  "model": "ctrgcn",
+  "aug": "standard",
+  "epochs": 30,
+  "params": 3378380,
+  "top1": 0.8941590189933777,
+  "top5": 0.981257975101471,
+  "train_minutes": 177.33473239739735,
+  "seed": 0
+ },
+ {
+  "run": "xsub_stgcn_robust",
+  "protocol": "xsub",
+  "model": "stgcn",
+  "aug": "robust",
+  "epochs": 30,
+  "params": 3142546,
+  "top1": 0.8755382895469666,
+  "top5": 0.9782252907752991,
+  "train_minutes": 84.94197814861933,
+  "seed": 0
+ },
+ {
+  "run": "xsub_stgcn_standard",
+  "protocol": "xsub",
+  "model": "stgcn",
+  "aug": "standard",
+  "epochs": 30,
+  "params": 3142546,
+  "top1": 0.889367401599884,
+  "top5": 0.9818645119667053,
+  "train_minutes": 84.38465529680252,
+  "seed": 0
+ },
+ {
+  "run": "xview_ctrgcn_standard",
+  "protocol": "xview",
+  "model": "ctrgcn",
+  "aug": "standard",
+  "epochs": 30,
+  "params": 3378380,
+  "top1": 0.9457532167434692,
+  "top5": 0.9931861162185669,
+  "train_minutes": 166.92308106422425,
+  "seed": 0
+ },
+ {
+  "run": "xview_stgcn_standard",
+  "protocol": "xview",
+  "model": "stgcn",
+  "aug": "standard",
+  "epochs": 30,
+  "params": 3142546,
+  "top1": 0.9357172846794128,
+  "top5": 0.9924466609954834,
+  "train_minutes": 80.07792639334997,
+  "seed": 0
+ }
+]
